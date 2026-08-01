@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ulang Tahun</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="phone-shell">
+        <div class="screen">
+            <div class="card" id="pinModal">
+                <div class="lock-icon">🔒</div>
+                <div class="title">请输入 PIN 码</div>
+
+                <div class="pin-row" id="pinRow">
+                    <div class="pin-dot"></div>
+                    <div class="pin-dot"></div>
+                    <div class="pin-dot"></div>
+                    <div class="pin-dot"></div>
+                </div>
+
+                <div class="keypad">
+                    <button class="num-btn" data-value="1">1</button>
+                    <button class="num-btn" data-value="2">2</button>
+                    <button class="num-btn" data-value="3">3</button>
+                    <button class="num-btn" data-value="4">4</button>
+                    <button class="num-btn" data-value="5">5</button>
+                    <button class="num-btn" data-value="6">6</button>
+                    <button class="num-btn" data-value="7">7</button>
+                    <button class="num-btn" data-value="8">8</button>
+                    <button class="num-btn" data-value="9">9</button>
+                    <button class="num-btn del" id="clearBtn">⌫</button>
+                    <button class="num-btn" data-value="0">0</button>
+                    <button class="num-btn del" id="okBtn">OK</button>
+                </div>
+
+                <div class="error-text" id="errorText"></div>
+            </div>
+
+            <div class="card hidden" id="content">
+                <div class="title">生日快乐！</div>
+                <div class="subtitle">点击蛋糕添加蜡烛，然后打开贺卡。</div>
+
+                <div class="cake-wrap">
+                    <div class="cake" id="cake">
+                        <img src="cakebd.png" alt="Kue ulang tahun" class="cake-image" />
+                        <div class="candle-list" id="candleList"></div>
+                    </div>
+                </div>
+
+                <div class="message" id="message">点击蛋糕添加蜡烛...</div>
+                <div class="wish hidden" id="wishText">许个愿吧</div>
+                <button class="blow-candle hidden" id="blowBtn">吹蜡烛</button>
+                <button class="open-letter hidden" id="openLetterBtn">打开信件</button>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
